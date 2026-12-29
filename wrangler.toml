@@ -10,3 +10,4 @@ enabled = true
 [[kv_namespaces]]
 binding = "KV"
 id = "564087846ead42119fd90da3f25d07f1"
+# deploy
